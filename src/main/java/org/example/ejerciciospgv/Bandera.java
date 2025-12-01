@@ -8,7 +8,7 @@ import javafx.scene.image.ImageView;
 import javafx.scene.layout.Pane;
 import javafx.stage.Stage;
 
-public class BanderaAnimada extends Application {
+public class Bandera extends Application {
 
     @Override
     public void start(Stage primaryStage) {
